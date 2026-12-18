@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Wrapper used by the desktop file / local installs.
+# Keeps the source tree on PYTHONPATH when running from a checkout.
+set -euo pipefail
+
+SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="${SOURCE_DIR}${PYTHONPATH:+:${PYTHONPATH}}"
+
+exec python3 -m aurora_launcher.main "$@"
