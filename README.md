@@ -53,7 +53,7 @@ sudo apt install python3 python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 \
 After this repo is on GitHub, users can install with:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Rronnurboja/AuroraLauncher/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rronnurboja/Aurora-Game-Launcher/main/install.sh | bash
 ```
 
 Or download `install.sh` from the repo and run:
