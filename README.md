@@ -71,7 +71,7 @@ and `mangohud`. Community runners are downloaded by Aurora itself.
 After this repo is public, install with one command:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Rronnurboja/AuroraLauncher/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rronnurboja/Aurora-Game-Launcher/main/install.sh | bash
 ```
 
 Or download `install.sh` from the repo and run one file:
