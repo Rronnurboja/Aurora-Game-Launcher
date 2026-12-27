@@ -4,7 +4,7 @@ set -euo pipefail
 # Public repos must never prompt for credentials. Fail clearly instead.
 export GIT_TERMINAL_PROMPT=0
 
-APP_ID="io.github.Rronnurboja.AuroraLauncher"
+APP_ID="io.github.Rronnurboja.Aurora-Game-Launcher"
 REPO_URL="${AURORA_REPO_URL:-https://github.com/Rronnurboja/Aurora-Game-Launcher.git}"
 BRANCH="${AURORA_BRANCH:-main}"
 INSTALL_DIR="${AURORA_INSTALL_DIR:-$HOME/.local/share/aurora-game-launcher}"
