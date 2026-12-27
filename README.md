@@ -158,3 +158,6 @@ Automatic artwork uses Steam’s public store search (no key) or an optional
 SteamGridDB API key, which is stored only in your local settings file.
 
 Licensed under GPL-3.0-or-later.
+
+
+<img width="1920" height="1080" alt="Aurora pic 1" src="https://github.com/user-attachments/assets/8f0bb982-3c28-48e3-9445-03684e61fa10" />
