@@ -26,6 +26,8 @@ No store account or login is required.
 - **Settings** — color scheme, paths, runner overrides, detection status and
   launcher options. Settings and the library live in standard XDG locations.
 
+## Screenshots
+
 <img width="1920" height="1080" alt="Aurora pic 1" src="https://github.com/user-attachments/assets/8f0bb982-3c28-48e3-9445-03684e61fa10" />
 
 <img width="1216" height="793" alt="Aurora pic 2" src="https://github.com/user-attachments/assets/292231eb-95d3-491c-bc2a-078f23efd92f" />
