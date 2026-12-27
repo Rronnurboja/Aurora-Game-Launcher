@@ -11,7 +11,7 @@ import os
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-APP_ID = "io.github.Rronnurboja.AuroraLauncher"
+APP_ID = "io.github.Rronnurboja.Aurora-Game-Launcher"
 APP_NAME = "Aurora Game Launcher"
 VERSION = "0.1.0"
 
