@@ -9,7 +9,7 @@ Terminal=false
 Categories=Game;
 Keywords=game;launcher;wine;proton;gaming;
 StartupNotify=true
-StartupWMClass=io.github.Rronnurboja.AuroraLauncher
+StartupWMClass=io.github.Rronnurboja.Aurora-Game-Launcher
 Actions=AddGame;
 
 [Desktop Action AddGame]
