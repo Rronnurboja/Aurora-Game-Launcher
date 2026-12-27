@@ -28,6 +28,8 @@ No store account or login is required.
 
 <img width="1920" height="1080" alt="Aurora pic 1" src="https://github.com/user-attachments/assets/8f0bb982-3c28-48e3-9445-03684e61fa10" />
 
+<img width="1216" height="793" alt="Aurora pic 2" src="https://github.com/user-attachments/assets/292231eb-95d3-491c-bc2a-078f23efd92f" />
+
 ## Requirements
 
 | Dependency | Why it is needed | Installed by `install.sh`? |
